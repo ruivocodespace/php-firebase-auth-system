@@ -14,7 +14,7 @@ if (isset($data['uid']) && isset($data['email'])) {
     $_SESSION['uid'] = $data['uid'];
     $_SESSION['email'] = $data['email'];
 
-    // FORÇA O PHP A GRAVAR NO DISCO AGORA ANTES QUE O JS REDIRECIONE
+    // FORÇA O PHP A GRAVAR NO DISCO ANTES QUE O JS REDIRECIONE
     session_write_close();
 
     echo json_encode(["sucesso" => true]);
